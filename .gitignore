@@ -1,0 +1,27 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+local.properties
+
+# Local toolchains & upstream vendor checkouts (clone via README instructions)
+tools/
+app/src/main/cpp/vendor/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Build outputs, signing keys & model weights
+*.apk
+*.aab
+*.keystore
+*.jks
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
